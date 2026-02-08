@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELE | Blog Informativo sobre TID</title>
+  <meta name="description" content="Blog informativo sobre Trastorno de Identidad Disociativo (TID) y la historia de ELE." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="nav container">
+      <a class="logo" href="#inicio">ELE</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre-tid">Sobre TID</a></li>
+        <li><a href="#ele">ELE</a></li>
+        <li><a href="#sistema">Sistema</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero container">
+      <p class="eyebrow">Blog informativo y humano</p>
+      <h1>Entender el TID desde información clara y una historia real</h1>
+      <p>
+        Este espacio comparte contenido educativo sobre <strong>Trastorno de Identidad Disociativo (TID)</strong>
+        y la experiencia de Eliana (ELE), una mujer uruguaya de 26 años.
+      </p>
+      <a class="btn" href="#blog">Leer entradas</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="section container" id="sobre-tid">
+      <h2>¿Qué es el TID?</h2>
+      <p>
+        El Trastorno de Identidad Disociativo (TID) es una condición de salud mental compleja.
+        Se asocia a mecanismos de disociación, generalmente vinculados a experiencias traumáticas,
+        y puede implicar estados de identidad distintos, lagunas de memoria y cambios en percepción,
+        emociones o conducta.
+      </p>
+      <div class="notice">
+        <p>
+          Nota: este sitio es informativo y no reemplaza evaluación psicológica o psiquiátrica profesional.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="ele">
+      <div class="container grid-2">
+        <div>
+          <h2>¿Quién es ELE?</h2>
+          <p>
+            ELE es el sobrenombre de Eliana. Su historia se comparte aquí con enfoque de respeto,
+            educación y visibilización del TID. El objetivo no es romantizar el trastorno, sino
+            informar y reducir estigma.
+          </p>
+        </div>
+        <article class="card">
+          <h3>Perfil base</h3>
+          <ul>
+            <li><strong>Nombre:</strong> Eliana</li>
+            <li><strong>Edad:</strong> 26 años</li>
+            <li><strong>País:</strong> Uruguay</li>
+            <li><strong>Sobrenombre:</strong> ELE</li>
+            <li><strong>Host:</strong> Lena</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="sistema">
+      <div class="section-head">
+        <h2>Partes reportadas del sistema</h2>
+        <div class="filters" id="filters">
+          <button class="chip active" data-filter="all">Todos</button>
+          <button class="chip" data-filter="ellie">Ellie</button>
+          <button class="chip" data-filter="alex">Alex</button>
+          <button class="chip" data-filter="love">Love</button>
+          <button class="chip" data-filter="lian">Lian</button>
+          <button class="chip" data-filter="lux">Lux</button>
+          <button class="chip" data-filter="lena">Lena</button>
+        </div>
+      </div>
+
+      <div class="cards" id="alterCards">
+        <article class="card alter" data-name="ellie">
+          <h3>Ellie</h3>
+          <p>Parte del sistema de ELE, descrita en sus relatos personales.</p>
+        </article>
+        <article class="card alter" data-name="alex">
+          <h3>Alex</h3>
+          <p>Parte del sistema de ELE, con su propia forma de expresión.</p>
+        </article>
+        <article class="card alter" data-name="love">
+          <h3>Love</h3>
+          <p>Parte del sistema de ELE, mencionada en su narrativa interna.</p>
+        </article>
+        <article class="card alter" data-name="lian">
+          <h3>Lian</h3>
+          <p>Parte del sistema de ELE, reconocida dentro del sistema.</p>
+        </article>
+        <article class="card alter" data-name="lux">
+          <h3>Lux</h3>
+          <p>Parte del sistema de ELE, con características propias.</p>
+        </article>
+        <article class="card alter" data-name="lena">
+          <h3>Lena (Host)</h3>
+          <p>Host actual del sistema, según la información compartida por ELE.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="blog">
+      <div class="container">
+        <h2>Entradas del blog</h2>
+        <div class="posts">
+          <article class="post" data-alter="lena">
+            <h3>1. ¿Cómo se siente el cambio de estado?</h3>
+            <p class="meta">Publicado por Lena</p>
+            <p>
+              Un texto introductorio sobre señales de cambio, memoria y autocuidado.
+            </p>
+            <button class="link-btn" data-expand>Leer más</button>
+            <p class="extra hidden">
+              Aquí puedes profundizar con ejemplos cotidianos y recursos de apoyo profesional.
+            </p>
+          </article>
+
+          <article class="post" data-alter="ellie">
+            <h3>2. Mitos comunes sobre el TID</h3>
+            <p class="meta">Publicado por Ellie</p>
+            <p>
+              Desmontando ideas erróneas: no es actuación, no es “doble personalidad” de ficción.
+            </p>
+            <button class="link-btn" data-expand>Leer más</button>
+            <p class="extra hidden">
+              Se explican diferencias entre información clínica, redes sociales y cine.
+            </p>
+          </article>
+
+          <article class="post" data-alter="alex">
+            <h3>3. Herramientas de regulación emocional</h3>
+            <p class="meta">Publicado por Alex</p>
+            <p>
+              Prácticas simples: respiración, anclaje sensorial y rutinas de estabilidad.
+            </p>
+            <button class="link-btn" data-expand>Leer más</button>
+            <p class="extra hidden">
+              En el futuro puedes conectar esta sección a una base de datos con recursos dinámicos.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section container" id="recursos">
+      <h2>Fuentes confiables y apoyo</h2>
+      <p>
+        Para comprender mejor el TID, consulta recursos clínicos revisados por profesionales.
+      </p>
+      <ul class="sources">
+        <li><a href="https://www.nhs.uk/mental-health/conditions/dissociative-disorders/" target="_blank" rel="noopener noreferrer">NHS: Dissociative disorders</a></li>
+        <li><a href="https://www.mayoclinic.org/health/dissociative-disorders/DS00574" target="_blank" rel="noopener noreferrer">Mayo Clinic: Dissociative disorders</a></li>
+        <li><a href="https://my.clevelandclinic.org/health/diseases/9792-dissociative-identity-disorder-multiple-personality-disorder" target="_blank" rel="noopener noreferrer">Cleveland Clinic: DID</a></li>
+      </ul>
+      <p class="small-note">
+        Si tú o alguien cercano está en riesgo inmediato de hacerse daño, busca ayuda de emergencia local.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>ELE Blog | Información, respeto y visibilidad sobre TID</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
